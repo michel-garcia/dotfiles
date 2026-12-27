@@ -36,6 +36,7 @@ return {
                         "vendor",
                     },
                     hidden = true,
+                    no_ignore = true,
                 },
                 live_grep = {
                     additional_args = {
